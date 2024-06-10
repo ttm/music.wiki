@@ -8,3 +8,9 @@
 
 `twine upload dist/*`
 
+## sources
+https://packaging.python.org/en/latest/tutorials/packaging-projects/
+
+https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+:::
